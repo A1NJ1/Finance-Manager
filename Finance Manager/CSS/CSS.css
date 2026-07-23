@@ -1,0 +1,66 @@
+.Account{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;              
+    width: 100%;
+    max-width: 400px;      
+    margin: 110px auto;        
+    padding: 100px;
+    border: 2px solid black;  
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+#Stats{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.stat_card{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 75px;
+    width: 400px;
+    box-sizing: border-box;
+}
+.stat_card h3{
+    margin:0 0 10px 0;
+}
+.stat_card p{
+    margin:0;
+}
+#Nav_Pane{
+    position: fixed;
+    top: 0;
+    left: -200px;
+    width: 200px;
+    height: 100vh;
+    background-color: bisque;
+
+}
+#Nav_Pane.show{
+    left:0;
+}
+#Nav_Pane ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    
+}
+#Nav_Pane a{
+    display: block;
+    color:black;
+    padding:10px 20px;
+    text-decoration: none;
+}
+#Close{
+    margin: 20px;
+    padding: 0;
+   
+    
+}
+
+.hidden{
+    display: none;
+}
