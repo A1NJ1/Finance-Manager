@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel ="stylesheet" href ="CSS/CSS.css">
-    <script src = "Javascript/Dashboard.js"></script>
+    <script src = "Javascript/Transaction.js"></script>
     <title>Document</title>
 </head>
 <body>
+    <h1 id = title>Finance Manager</h1>
     <button id = "Open"> Open</button>
     <div id = "Nav_Pane">
         <h1>Finance Manager</h1>
@@ -19,5 +20,34 @@
         </ul>
         <button id = "Close"> Close</button>
     </div>
+
+    <button type ="button" id = Add_Transaction>Add transaction</button>
+    <div id = "Mymodal" class = "modal">
+        <div class = "Modal_content">
+            <span class = "close_Modal">X</span>
+            <label for = Date>Enter Date: </label>
+            <input type ="date" id = 'Date' name = 'Date'>
+            <label for = Place>Where you ordered from: </label>
+            <input type="text" id = 'Place' name = 'Place'>
+            <label for = Money>Enter Amount</label>
+            <input type="text" id = 'Money' name = 'Money'>
+            <button type ="button" id = "Add">Add</button>
+        </div>
+    </div>
+    <div id = "History">
+        <table id = "Tables">
+            <thead id = "T_Headings">
+                <tr>
+                    <th>Date</th>
+                    <th>Place</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            
+            <tbody id = "Tbody">
+            </tbody>
+        </table>
+    </div>
+
 </body>
 </html>
